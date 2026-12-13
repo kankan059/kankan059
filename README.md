@@ -1,18 +1,14 @@
-![Kangkan — campus projects](./header.svg)
+![Kangkan — web developer](./header.svg)
 
-I build web apps for campus life. Some of my favorite projects started with a friend asking for help.
+I’m Kangkan, a web developer. I build PHP and MySQL applications and work with JavaScript and React on the frontend.
 
-### Selected projects
+### Tech stack
 
-| Project | What you can do with it |
-| --- | --- |
-| [CampusFind](https://github.com/kankan059/campusfind) | Report a lost item or check what someone has found on campus. Built with PHP and MySQL. |
-| [Digital Learning & Mock Test Portal](https://github.com/kankan059/digital-learning-and-mock-test-portal) | Read study material and take practice tests in one place. |
-| [Student Management System](https://github.com/kankan059/student-management-system) | Manage student records through a PHP web interface. |
+| Frontend | Backend & database | Tools |
+| --- | --- | --- |
+| JavaScript, React, Bootstrap | PHP, MySQL | Git, Linux |
 
-**My toolkit** · PHP · MySQL · JavaScript · React · Bootstrap · Git
-
-### My contribution trail
+### Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kankan059/kankan059/output/snake-dark.svg">
