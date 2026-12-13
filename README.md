@@ -1,20 +1,21 @@
 ![Kangkan, web developer. A light travels between buildings on an illustrated campus at dusk.](./assets/campus-at-dusk.gif)
 
-I’m Kangkan. I build web apps for campus life. Two of my projects started with everyday questions. How do you get a lost item back to its owner? Where can a student find a book and take a practice test in the same place?
+I’m Kangkan. I build web apps and write Python tools. I like working on both sides of an app, from animating a React interface to designing the API and database behind it. My projects range from event and learning platforms to mapping and route analysis.
 
-## Selected projects
+## Languages & skills
 
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| [**CampusFind**](https://github.com/kankan059/campusfind) | Report a lost item, browse finds, and submit an ownership claim. | PHP · MySQL · Bootstrap |
-| [**TechXetra**](https://github.com/kankan059/TechXetraWebsite) | Browse festival events, check the schedule, and manage registrations. | TypeScript · Next.js · GSAP |
-| [**Digital Learning & Mock Test Portal**](https://github.com/kankan059/digital-learning-and-mock-test-portal) | Read course books and take mock tests in one student portal. | PHP · SQL |
+<a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub"><img align="right" width="126" src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" alt="Coding animation from Cool GIFs for GitHub"></a>
 
-## Skills
+- **Languages** · JavaScript, TypeScript, Python, PHP, SQL
+- **Frontend** · HTML, CSS, React, Next.js
+- **Styling & animation** · Tailwind CSS, Bootstrap, GSAP
+- **APIs & databases** · FastAPI, MySQL
+- **Mapping & data analysis** · GeoPandas, NetworkX, OSMnx
+- **Developer tools** · Git, Linux
 
-**Frontend** · TypeScript, JavaScript, React, Next.js, HTML, CSS<br>
-**Styling & animation** · Bootstrap, Tailwind CSS, GSAP<br>
-**Backend & tools** · PHP, MySQL, Git, Linux
+[Explore my repositories →](https://github.com/kankan059?tab=repositories)
+
+<br clear="right">
 
 ## Contribution snake
 
