@@ -11,11 +11,13 @@ I’m Kongkon. I build web apps and write Python tools. I like working on both s
 - **Styling & animation** · Tailwind CSS, Bootstrap, GSAP
 - **APIs & databases** · FastAPI, MySQL , MongoDB
 - **Developer tools** · Git, Linux
+
+<br>
+
 [Explore my repositories →](https://github.com/kankan059?tab=repositories)
 
-<br clear="right">
 
-<a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub"><img align="center" width="50%" src="<a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">" alt="Coding animation from Cool GIFs for GitHub"></a>
+<a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub"><img align="center" width="50%" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Coding animation from Cool GIFs for GitHub"></a>
 
 <br clear="right">
 
