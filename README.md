@@ -1,18 +1,28 @@
-![Kangkan — web developer](./header.svg)
+![Kangkan, web developer. A light travels between buildings on an illustrated campus at dusk.](./assets/campus-at-dusk.gif)
 
-I’m Kangkan, a web developer. I build PHP and MySQL applications and work with JavaScript and React on the frontend.
+I’m Kangkan. I build web apps for campus life. Two of my projects started with everyday questions. How do you get a lost item back to its owner? Where can a student find a book and take a practice test in the same place?
 
-### Tech stack
+## Selected projects
 
-| Frontend | Backend & database | Tools |
-| --- | --- | --- |
-| JavaScript, React, Bootstrap | PHP, MySQL | Git, Linux |
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| [**CampusFind**](https://github.com/kankan059/campusfind) | Report a lost item, browse finds, and submit an ownership claim. | PHP · MySQL · Bootstrap |
+| [**TechXetra**](https://github.com/kankan059/TechXetraWebsite) | Browse festival events, check the schedule, and manage registrations. | TypeScript · Next.js · GSAP |
+| [**Digital Learning & Mock Test Portal**](https://github.com/kankan059/digital-learning-and-mock-test-portal) | Read course books and take mock tests in one student portal. | PHP · SQL |
 
-### Contributions
+## Skills
+
+**Frontend** · TypeScript, JavaScript, React, Next.js, HTML, CSS<br>
+**Styling & animation** · Bootstrap, Tailwind CSS, GSAP<br>
+**Backend & tools** · PHP, MySQL, Git, Linux
+
+## Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kankan059/kankan059/output/snake-dark.svg">
-  <img alt="An animated snake weaving through my GitHub contributions" src="https://raw.githubusercontent.com/kankan059/kankan059/output/snake.svg">
+  <img width="100%" alt="A snake eats the squares in my GitHub contribution graph" src="https://raw.githubusercontent.com/kankan059/kankan059/output/snake.svg">
 </picture>
 
-[Email me](mailto:kankanray059@gmail.com) · [Instagram](https://www.instagram.com/kongkon_ray_) · Discord `kongkon_ray_`
+## Get in touch
+
+<img src="./assets/paper-plane.gif" width="56" height="32" align="absmiddle" alt=""> &nbsp; <a href="mailto:kankanray059@gmail.com">Email me</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/kongkon_ray_">Instagram</a> &nbsp;·&nbsp; Discord <code>kongkon_ray_</code>
