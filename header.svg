@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" role="img" aria-labelledby="title">
+<title id="title">Kangkan · Campus projects</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#43726c"/></pattern></defs>
+<style>.trail{stroke-dasharray:20 500;animation:slide 7s linear infinite}@keyframes slide{to{stroke-dashoffset:-520}}@media(prefers-reduced-motion:reduce){.trail{animation:none}}</style>
+<rect width="900" height="210" rx="18" fill="#102925"/><rect width="900" height="210" rx="18" fill="url(#grid)"/>
+<g font-family="system-ui,sans-serif"><text x="40" y="60" fill="#a7e8bd" font-size="19" letter-spacing="3">@kankan059</text><text x="36" y="150" fill="#f2f4de" font-weight="700" font-size="84">Kangkan</text></g>
+<g fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"><path id="route" d="M535 160h54v-45h72V65h70v50h78V50h52" stroke="#406e62"/><path class="trail" d="M535 160h54v-45h72V65h70v50h78V50h52" stroke="#bef987"/></g>
+</svg>
