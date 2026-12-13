@@ -1,19 +1,19 @@
 ![Kangkan, web developer. A light travels between buildings on an illustrated campus at dusk.](./assets/campus-at-dusk.gif)
 
-I’m Kangkan. I build web apps and write Python tools. I like working on both sides of an app, from animating a React interface to designing the API and database behind it. My projects range from event and learning platforms to mapping and route analysis.
+I’m Kongkon. I build web apps and write Python tools. I like working on both sides of an app, from animating a React interface to designing the API and database behind it. i also interested in cybersecurity 
 
 ## Languages & skills
 
-<a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub"><img align="right" width="126" src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" alt="Coding animation from Cool GIFs for GitHub"></a>
+<a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub"><img align="right" width="226" src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" alt="Coding animation from Cool GIFs for GitHub"></a>
 
-- **Languages** · JavaScript, TypeScript, Python, PHP, SQL
+- **Languages** · JavaScript, TypeScript, Python, PHP, SQL , cpp , c 
 - **Frontend** · HTML, CSS, React, Next.js
 - **Styling & animation** · Tailwind CSS, Bootstrap, GSAP
-- **APIs & databases** · FastAPI, MySQL
-- **Mapping & data analysis** · GeoPandas, NetworkX, OSMnx
+- **APIs & databases** · FastAPI, MySQL , MongoDB
 - **Developer tools** · Git, Linux
 
 [Explore my repositories →](https://github.com/kankan059?tab=repositories)
+<a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub"><img align="right" width="226" src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" alt="Coding animation from Cool GIFs for GitHub"></a>
 
 <br clear="right">
 
