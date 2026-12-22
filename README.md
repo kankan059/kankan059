@@ -1,4 +1,4 @@
-![Kongkon, web developer. A light travels between buildings on an illustrated campus at dusk.](./assets/campus-at-dusk.gif)
+![GitHub • Kongkon Ray — campus at sunset](./kongkon-banner.png)
 
 Hey, I’m Kongkon. I build web apps and spend most of my time on the frontend. I like the little details in a React interface, from how a button feels when you click it to how smoothly a page loads. I also work on APIs and databases, write Python tools, and enjoy learning about cybersecurity.
 
